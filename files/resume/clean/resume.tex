@@ -87,16 +87,14 @@ Machine-learning researcher and engineer specializing in multimodal pre-training
       {Toss Bank}{Seoul, South Korea}
       {Data Scientist}{Jan 2026 - Present}
       \resumeItemListStart
-        \resumeItem{[Lead] End-to-End Document AI}
-          {Led document extraction from research through production with a 1-billion-parameter vision-language model for multi-page classification, orientation, layout detection, optical character recognition, and table understanding, paired with a 35-billion-parameter mixture-of-experts language model (3 billion active parameters) for key-value extraction. Post-trained the vision-language model, built stage-level diagnostics, and reached 61\% exact-match accuracy.}
+        \resumeItem{[Lead] AI KYC}
+          {Developed on-device ID-card and face detection to standardize mobile capture, automated ID-card approval and rejection, and multitask face-embedding models for verification decisions.}
         \resumeItem{Language Model Evaluation}
-          {Built a benchmark using public evaluation protocols and scoring criteria to compare Qwen3.5-397B, Qwen3.8, GLM-5.3, and DeepSeek V4 Flash 0731. Measured agentic capability and Korean-language understanding.}
-        \resumeItem{[Lead] AI Authentication}
-          {Developed an identity-card recognition and facial-verification model for real-time mobile inference. Validated on-device performance using Open Neural Network Exchange (ONNX) and WebGPU.}
-        \resumeItem{Enterprise AI Answering Agent}
-          {Built an internal Slack answering agent using Qwen3-0.6B and tool calling. Curated fine-tuning data from internal knowledge notes, Slack threads, team knowledge bases, and code and runbooks in 31 GitHub repositories, removing personally identifiable information. Tracked source region, topic, task type and complexity, token count, data origin, and whether answers came from ground truth or a teacher model; built segmented loss analysis to surface training issues. Added a demo bot that routes between hosted large language models and a fine-tuned model running locally on Mac; recorded thumbs-up and thumbs-down feedback to guide later fine-tuning.}
-        \resumeItem{On-premise AI Coding Agent}
-          {Designed planner/critic/executor orchestration for coding agents using GLM-5.3 and Qwen3.5-397B. A task router selects a small-model executor for simple tool calls, including Kubeflow jobs, or a large-model executor for complex coding. Three critics review results and vote by majority to resolve disagreements and decide when to loop for revisions. Added persistent-memory knowledge agents for internal domain questions the isolated environment could not answer through web search, plus specialist agents for translation, MLflow, and pull-request review; integrated OpenCode command-line and text interfaces with Kubeflow.}
+          {Built an in-house benchmark aligned with public evaluation protocols and scoring heuristics to compare Qwen 3.8 Flash and GLM 5.3 Flash, focusing on agentic capability and Korean-language understanding.}
+        \resumeItem{[Lead] Internal AI Agents}
+          {Led enterprise answering-agent development, connecting knowledge bases and agent bots across 113 teams. Evaluated Qwen 3.8 Flash and GLM 5.3 Flash using LLM-as-a-judge and optimized privacy-aware agent harnesses and MCP integrations for Notion, Slack, Jira, Kibana, and Grafana. Added Langfuse tracing and an LLM-as-a-judge pipeline for automated knowledge-base updates through GitHub pull requests and conflict resolution.}
+        \resumeItem{[Lead] End-to-End Document AI and KIE}
+          {Led the research-to-production pipeline combining a 1B-parameter vision-language model for multi-page classification, orientation, layout, OCR, and table understanding with a 35B-parameter MoE LLM (3B active) for key-value extraction. Post-trained the vision-language model, built stage-level diagnostics, and reached 61\% exact match for automation-ready outputs.}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -144,12 +142,10 @@ Machine-learning researcher and engineer specializing in multimodal pre-training
       {Building a reproducible evaluation and improvement framework for document vision-language models with fewer than one billion parameters, covering accuracy, calibration, robustness, and low-rank adaptation.}
     \resumeSubItem{\MYhref{https://github.com/SangbumChoi/Absorbed}{Absorbed}}
       {Developing an open-source SwiftUI roguelike with turn-based combat, branching expeditions, spirit capture, persistent progression, and English/Korean localization.}
+    \resumeSubItem{\MYhref{https://github.com/SangbumChoi/Wallace}{Wallace}}
+      {Building a local-first knowledge workspace that connects documents and conversations through a graph, with shared workspaces and AI-assisted workflows.}
     \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pulls?q=is\%3Apr+SangbumChoi}{Hugging Face Transformers}}
-      {Contributed more than 40 pull requests to the Transformers codebase across multimodal and vision models, shipping model architectures, processors, conversion scripts, distributed-training fixes, tests, and documentation.}
-    \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pull/32317}{Hugging Face Transformers - Segment Anything 2}}
-      {Led the integration of Segment Anything 2 into Transformers, including model support, image and video processors, conversion tools, documentation, and tests; credited in the official model documentation.}
-    \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pull/43451}{Hugging Face Transformers - Molmo2}}
-      {Opened Molmo2 support for Transformers and published \MYhref{https://huggingface.co/danelcsb/Molmo2-4B}{danelcsb/Molmo2-4B} on the Hugging Face Hub.}
+      {Contributed model integrations including SAM2, Molmo2, RT-DETR, and ViTPose, spanning architectures, processors, checkpoint conversion, documentation, tests, and distributed training fixes. Led the SAM2 integration and published Molmo2-4B on the Hugging Face Hub.}
   \resumeSubHeadingListEnd
 
 %-----------PAPERS----------------

@@ -87,14 +87,14 @@ Former entrepreneur and research scientist with 6+ years of experience leading p
       {Toss Bank}{Seoul, South Korea}
       {Data Scientist}{Jan 2026 - Present}
       \resumeItemListStart
-        \resumeItem{On-premise AI Agent System}
-          {Building on-premise tool-calling agents that route requests between direct question answering and RAG over internal documents retrieved with image embeddings.}
-        \resumeItem{AI Authentication -- My ID MFR}
-          {Developing My ID MFR for mobile ID card recognition and facial verification with ONNX models running through WebGPU; combining face anti-spoofing, multitask depth/normal/keypoint estimation, and face-embedding similarity.}
+        \resumeItem{[Lead] AI KYC}
+          {Developed on-device ID-card and face detection to standardize mobile capture, automated ID-card approval and rejection, and multitask face-embedding models for verification decisions. Designed mobile and server-side facial and texture-frame fusion with anti-spoofing, depth, normal, and keypoint estimation; deployed at peak demand of 127 requests per minute.}
         \resumeItem{Language Model Evaluation}
-          {Building an in-house language model benchmark aligned with public evaluation protocols and scoring heuristics to compare Qwen and GLM models and analyze performance differences.}
-        \resumeItem{[Lead] End-to-End Document Information Extraction}
-          {Led the full research and production pipeline for an approximately 1B-parameter vision-language model spanning multi-page classification, orientation, layout detection, OCR/table understanding, and LLM-based key-value extraction; post-trained the model, designed stage-level diagnostics, and reached 61\% exact-match accuracy for automation-ready outputs.}
+          {Built an in-house benchmark aligned with public evaluation protocols and scoring heuristics to compare Qwen 3.8 Flash and GLM 5.3 Flash, focusing on agentic capability and Korean-language understanding.}
+        \resumeItem{[Lead] Internal AI Agents}
+          {Led enterprise answering-agent development, connecting knowledge bases and agent bots across 113 teams. Tested Qwen 3.8 Flash and GLM 5.3 Flash and designed LLM-as-a-judge evaluations. Built and optimized privacy-aware agent harnesses and MCP integrations for Notion, Slack, Jira, Kibana, and Grafana. Added Langfuse tracing and an LLM-as-a-judge pipeline for automated knowledge-base updates through GitHub pull requests and conflict resolution.}
+        \resumeItem{[Lead] End-to-End Document AI and Key Information Extraction (KIE)}
+          {Led the research-to-production pipeline combining a 1B-parameter vision-language model for multi-page classification, orientation, layout, OCR, and table understanding with a 35B-parameter MoE LLM (3B active) for key-value extraction. Post-trained the vision-language model, built stage-level diagnostics, and reached 61\% exact match for automation-ready outputs. Monthly SaaS volume is 12,000 requests and 24,000 document pages.}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -158,18 +158,10 @@ Former entrepreneur and research scientist with 6+ years of experience leading p
       {Building a reproducible evaluation and improvement framework for sub-1B document VLMs, covering accuracy, calibration, robustness, and LoRA adaptation. Unified public document datasets into a shared evaluation and training format, with deduplication, held-out splits, task-specific metrics, and ablation studies.}
     \resumeSubItem{\MYhref{https://github.com/SangbumChoi/Absorbed}{Absorbed}}
       {Developing an open-source SwiftUI roguelike with turn-based combat, branching expeditions, spirit capture, persistent progression, and English/Korean localization. Built deterministic content, asset, localization, and balance checks; currently a playable iOS prototype under active development.}
+    \resumeSubItem{\MYhref{https://github.com/SangbumChoi/Wallace}{Wallace}}
+      {Building a local-first knowledge workspace that connects documents and conversations through a graph, with shared workspaces and AI-assisted workflows.}
     \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pulls?q=is\%3Apr+SangbumChoi}{Hugging Face Transformers}}
-      {Contributed 40+ pull requests to a large production codebase across multimodal and vision models, independently shipping model architectures, processors, conversion scripts, distributed training fixes, tests, and documentation.}
-    \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pull/32317}{Hugging Face Transformers - Segment Anything 2}}
-      {Led the integration of SAM2 into Transformers across model architecture, image/video processing, conversion scripts, documentation, and integration tests. The PR was merged on 2025-08-13 after a long community review cycle and is credited in the official \MYhref{https://huggingface.co/docs/transformers/model_doc/sam2}{SAM2 documentation}.}
-    \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pull/43451}{Hugging Face Transformers - Molmo2}}
-      {Opened Molmo2 support for Transformers, including model integration work for a multimodal VLM family, and published \MYhref{https://huggingface.co/danelcsb/Molmo2-4B}{danelcsb/Molmo2-4B} on the Hugging Face Hub.}
-    \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pull/29077}{RT-DETR}}
-      {Implemented RT-DETR support in Transformers.}
-    \resumeSubItem{\MYhref{https://github.com/huggingface/transformers/pull/30530}{ViTPose}}
-      {Implemented ViTPose support in Transformers.}
-    \resumeSubItem{Training and Distributed Fixes}
-      {Fixed DETA auxiliary training loss issue and improved gathering behavior in multi-GPU training pipelines; additional contributions are available in \MYhref{https://github.com/huggingface/transformers/pulls?q=sangbumchoi}{Transformers pull requests}.}
+      {Contributed model integrations including SAM2, Molmo2, RT-DETR, and ViTPose, spanning architectures, processors, checkpoint conversion, documentation, tests, and distributed training fixes. Led the SAM2 integration and published Molmo2-4B on the Hugging Face Hub.}
   \resumeSubHeadingListEnd
 
 %-----------PAPERS----------------

@@ -501,8 +501,8 @@ function groundedAnswer(prompt) {
 
   if (/my\s*id|webgpu|spoof|qwen|glm|toss\s*bank|tossbank|document|authentication|agent|토스\s*뱅크|토스은행|문서|인증|에이전트/.test(query)) {
     return korean
-      ? "Toss Bank에서 Daniel은 내부 LLM을 사용하는 온프레미스 AI 에이전트, ONNX·WebGPU 기반 모바일 신분증·얼굴 인증, 그리고 약 10억 파라미터 VLM 기반의 end-to-end 문서 추출 파이프라인을 개발합니다. 분류·회전·레이아웃·OCR/표·키값 추출 단계별 평가를 설계했고, 자동 처리 가능한 결과 기준 exact match 61%를 달성했습니다. 에이전트는 직접 응답과 이미지 임베딩 기반 문서 RAG를 선택하며, 공개 평가 프로토콜에 맞춘 Qwen·GLM 사내 벤치마크도 구축합니다."
-      : "At Toss Bank, Daniel works on an on-premise AI agent using internally deployed LLMs, mobile ID and facial verification using ONNX and WebGPU, and an end-to-end document extraction pipeline with an approximately 1B-parameter VLM. His agents route direct answers versus RAG with image-embedding retrieval; he also builds in-house Qwen/GLM evaluations aligned with public benchmarks. He designed stage-level evaluation and reached a 61% exact-match baseline for automation-ready outputs.";
+      ? "Toss Bank에서 Daniel은 모바일 신분증·얼굴 탐지와 자동 심사를 포함한 AI KYC, 문서 정보 추출(KIE), 113개 팀의 지식베이스와 에이전트 봇을 연결하는 내부 AI 에이전트를 이끌고 있습니다. LLM-as-a-judge 평가와 개인정보 보호를 고려한 MCP 연동도 담당합니다."
+      : "At Toss Bank, Daniel leads AI KYC, including mobile ID and face detection and automated verification, end-to-end document AI and key information extraction, and internal AI answering agents connecting knowledge bases and bots across 113 teams. He also develops LLM-as-a-judge evaluations and privacy-aware MCP integrations.";
   }
 
   if (/superb|multimodal|ground|training|gpu|dataset|cvpr|멀티모달|학습|데이터/.test(query)) {
