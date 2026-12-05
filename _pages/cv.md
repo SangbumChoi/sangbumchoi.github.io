@@ -43,10 +43,10 @@ Work experience
 ======
 * 2026/01-Present: Data Scientist
   * <span style="font-weight:bold">Toss Bank (토스뱅크)</span>
-  * Building on-premise tool-calling agents that route requests between direct question answering and RAG over internal documents retrieved with image embeddings.
-  * Building an in-house language model benchmark aligned with public evaluation protocols and scoring heuristics to compare Qwen and GLM models and analyze performance differences.
-  * Developing mobile ID card recognition and facial verification with ONNX models running through WebGPU; combining face anti-spoofing, multitask depth/normal/keypoint estimation, and face-embedding similarity.
-  * Post-trained and evaluated an approximately 1B-parameter vision-language model in an end-to-end document extraction pipeline, reaching 61% exact-match accuracy for automation-ready outputs.
+  * **[Lead] AI KYC:** Developed mobile ID-card and face detection to standardize capture, automated ID-card approval and rejection, and multitask face-embedding models for verification decisions.
+  * **Language-model evaluation:** Built an in-house benchmark aligned with public protocols to compare Qwen 3.8 Flash and GLM 5.3 Flash on agentic capability and Korean-language understanding.
+  * **[Lead] Internal AI agents:** Led enterprise answering agents connecting knowledge bases and agent bots across 113 teams. Tested Qwen 3.8 Flash and GLM 5.3 Flash, designed LLM-as-a-judge evaluations, and optimized privacy-aware harnesses and MCP integrations for Notion, Slack, Jira, Kibana, and Grafana. Added Langfuse tracing and an LLM-as-a-judge pipeline for automated knowledge-base updates through GitHub pull requests and conflict resolution.
+  * **[Lead] End-to-end document AI and KIE:** Led vision-language-based document processing and key information extraction, built stage-level diagnostics, and reached 61% exact match for automation-ready outputs.
 
 * 2021/09-2026/01: Machine Learning Engineer
   * <span style="font-weight:bold">SuperbAI</span>

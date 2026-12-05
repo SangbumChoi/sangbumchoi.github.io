@@ -12,11 +12,10 @@
     "title": "Data Scientist",
     "dates": "January 2026 to present",
     "projects": [
-      "Building on-premise tool-calling agents that route requests between direct question answering and RAG over internal documents retrieved with image embeddings.",
-      "Developing mobile ID card recognition and facial verification with ONNX models running through WebGPU; combining face anti-spoofing, multitask depth/normal/keypoint estimation, and face-embedding similarity.",
-      "Building an in-house language model benchmark aligned with public evaluation protocols and scoring heuristics to compare Qwen and GLM models and analyze performance differences.",
-      "An end-to-end document extraction pipeline using an approximately 1B-parameter vision-language model, including document classification, orientation, layout, OCR and table understanding, and key-value extraction.",
-      "Designed stage-level evaluation and reached a 61 percent exact-match baseline for automation-ready outputs."
+      "[Lead] Developed AI KYC systems: on-device ID-card and face detection to standardize mobile capture, automated ID-card approval and rejection, and multitask face-embedding models for facial verification decisions.",
+      "Built an in-house benchmark aligned with public protocols to compare Qwen 3.8 Flash and GLM 5.3 Flash on agentic capability and Korean-language understanding.",
+      "[Lead] Led internal AI answering agents connecting knowledge bases and agent bots across 113 teams; tested Qwen 3.8 Flash and GLM 5.3 Flash, designed LLM-as-a-judge evaluations, and optimized privacy-aware harnesses and MCP integrations for Notion, Slack, Jira, Kibana, and Grafana. Added Langfuse tracing and an LLM-as-a-judge pipeline for automated knowledge-base updates through GitHub pull requests and conflict resolution.",
+      "[Lead] Led end-to-end document AI and key information extraction (KIE), using a vision-language model for classification, orientation, layout, OCR, and table understanding and an LLM for key-value extraction. Post-trained the vision-language model, built stage-level diagnostics, and reached 61 percent exact match for automation-ready outputs."
     ]
   },
   "previous_work": {
